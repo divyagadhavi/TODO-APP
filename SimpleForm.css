@@ -1,0 +1,36 @@
+.simple-form {
+  width: 320px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fafafa;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.simple-form h2 {
+  margin-bottom: 20px;
+}
+
+.simple-form input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.simple-form button {
+  padding: 10px 25px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.success-msg {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}

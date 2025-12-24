@@ -1,0 +1,38 @@
+.counter {
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+  }
+  
+  .counter h2 {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .counter button {
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .counter button:first-child {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .counter button:last-child {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  .counter button:hover {
+    opacity: 0.9;
+  }
+  

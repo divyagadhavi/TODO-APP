@@ -1,0 +1,37 @@
+.login-status {
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    background-color: #f1f1f1;
+  }
+  
+  .login-status h2 {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .login-status button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .login-status button.login {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .login-status button.logout {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  .login-status button:hover {
+    opacity: 0.9;
+  }
+  
